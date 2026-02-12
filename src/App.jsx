@@ -8,6 +8,7 @@ function App() {
   const[user,setUser]=useState({name:"Aarzoo"});
   return(
     <>
+    // just testings
     <UserContext.Provider value ={user}>
       <ChildA/>
       </UserContext.Provider></>
